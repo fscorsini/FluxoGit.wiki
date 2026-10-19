@@ -264,3 +264,4 @@ git checkout -b hotfix/<nome-do-bug> # Cria e muda para a nova branch de hotfix
 # Referências
 ## Referências para o Git
 * [A Visual Git Reference Guide](https://marklodato.github.io/visual-git-guide/index-en.html)
+* Desenvolvido pelo Prof. Emerson Carvalho
