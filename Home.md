@@ -1,6 +1,5 @@
-Welcome to the mapsgame wiki!
-
 # Introdução
+### Desenvolvido pelo Prof. Emerson Carvalho
 
 Um **workflow de desenvolvimento** é um conjunto de estratégias de ramificação (**branching**) adotadas em projetos de software para organizar o **versionamento**, minimizar **conflitos** e garantir a **qualidade** do **código** e do **processo** de desenvolvimento. Existem diferentes workflows propostos para atender a essas necessidades, cada um com características específicas para otimizar a gestão do projeto e o fluxo de trabalho da equipe. 
 
@@ -264,4 +263,3 @@ git checkout -b hotfix/<nome-do-bug> # Cria e muda para a nova branch de hotfix
 # Referências
 ## Referências para o Git
 * [A Visual Git Reference Guide](https://marklodato.github.io/visual-git-guide/index-en.html)
-* Desenvolvido pelo Prof. Emerson Carvalho
