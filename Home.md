@@ -1,5 +1,5 @@
 # Introdução
-### Desenvolvido pelo Prof. Emerson Carvalho
+###### Desenvolvido pelo Prof. Emerson Carvalho
 
 Um **workflow de desenvolvimento** é um conjunto de estratégias de ramificação (**branching**) adotadas em projetos de software para organizar o **versionamento**, minimizar **conflitos** e garantir a **qualidade** do **código** e do **processo** de desenvolvimento. Existem diferentes workflows propostos para atender a essas necessidades, cada um com características específicas para otimizar a gestão do projeto e o fluxo de trabalho da equipe. 
 
